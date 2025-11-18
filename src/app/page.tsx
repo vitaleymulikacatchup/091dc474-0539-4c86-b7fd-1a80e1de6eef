@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
@@ -11,9 +11,9 @@ import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import BlogCardOne from '@/components/sections/blog/BlogCardOne';
 import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FooterSocial from '@/components/sections/footer/FooterSocial';
-import { BookOpen, Coffee, Heart, Flame, Leaf, Home, Star, MenuBook, MessageCircle, Users, Mail, Instagram, Facebook, Twitter } from "lucide-react";
+import { BookOpen, Coffee, Heart, Flame, Leaf, Star, Menu, MessageCircle, Users, Mail, Instagram, Facebook, Twitter } from "lucide-react";
 
-export default function Home() {
+export default function HomePage() {
   return (
     <ThemeProvider
       defaultButtonVariant="hover-bubble"
@@ -76,11 +76,6 @@ export default function Home() {
               title: "Fresh Ingredients",
               description: "All our pastries and food items are made daily with the finest local ingredients.",
               icon: Leaf
-            },
-            {
-              title: "Cozy Atmosphere",
-              description: "Our welcoming space is perfect for work, meetings, or simply enjoying a quiet moment.",
-              icon: Home
             }
           ]}
           imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_30ordogEOn7VO6LZdIWb5atLXky/uploaded-1763464529927-6dyl4vky.jpg"
@@ -99,21 +94,21 @@ export default function Home() {
           animationType="blur-reveal"
           features={[
             {
-              id: "1",
+              id: 1,
               title: "Artisan Coffee",
               description: "Hand-selected premium beans roasted to perfection, creating unique flavor profiles that delight your senses.",
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_30ordogEOn7VO6LZdIWb5atLXky/uploaded-1763464529927-6dyl4vky.jpg",
               imageAlt: "Artisan coffee beans and roasting"
             },
             {
-              id: "2",
+              id: 2,
               title: "Fresh Pastries",
               description: "Baked fresh daily by our skilled bakers, our pastries pair perfectly with your favorite coffee blend.",
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_30ordogEOn7VO6LZdIWb5atLXky/uploaded-1763464532102-joa1l1zj.jpg",
               imageAlt: "Fresh bakery pastries and croissants"
             },
             {
-              id: "3",
+              id: 3,
               title: "Cozy Atmosphere",
               description: "A warm, inviting space designed for relaxation, productivity, and meaningful conversations over great coffee.",
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_30ordogEOn7VO6LZdIWb5atLXky/uploaded-1763464534106-es9slkuq.jpg",
@@ -128,7 +123,7 @@ export default function Home() {
           title="Our Menu"
           description="Explore our carefully curated selection of premium coffees and fresh pastries."
           tag="Menu"
-          tagIcon={MenuBook}
+          tagIcon={Menu}
           textboxLayout="default"
           gridVariant="uniform-all-items-equal"
           animationType="slide-up"
